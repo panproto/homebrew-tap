@@ -1,25 +1,25 @@
 class PanprotoCli < Formula
   desc "Schematic version control CLI for panproto"
-  homepage "https://github.com/panproto/panproto"
-  version "0.78.0"
+  homepage "https://panproto.dev"
+  version "0.78.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.0/panproto-cli-aarch64-apple-darwin.tar.xz"
-      sha256 "fcbfe168c21cb86b03854455ff1fb6e424637ce8a1ad85fad717fb5b947d2d99"
+      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-cli-aarch64-apple-darwin.tar.xz"
+      sha256 "75687f52271bab8187d6617e7b9b44031fa51343008235610e45289fa6054aa3"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.0/panproto-cli-x86_64-apple-darwin.tar.xz"
-      sha256 "8bc99a06ecdd2687dcb25f7fc52f69257ce17b0d4546d8561cc60b35897e0686"
+      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-cli-x86_64-apple-darwin.tar.xz"
+      sha256 "fdcfc374f0cbfbdc059f6bfce7b0d32eb16248d6eaf7fa12d3ae57d6634ead99"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.0/panproto-cli-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "734ee58df795ac0ec74b2dcb4667b58bede2b042995cadc74c72ebce61a8850c"
+      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-cli-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "90b9c9159ec6d317a114137ebf97aca128fbddef0778d157f8a8f04df28743a4"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.0/panproto-cli-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "658d93b9b1eb0886c612036d0c1eb131b07b928ee51556ac80cc53f971c022d7"
+      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-cli-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "4c013fd3619782b653341fecd1b760081429460da6825f4f492080a564f784d9"
     end
   end
   license "MIT"
