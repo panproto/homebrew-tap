@@ -1,25 +1,25 @@
 class PanprotoGitRemote < Formula
   desc "Git remote helper for panproto:// URLs (enables git push/pull/clone via panproto)"
   homepage "https://panproto.dev"
-  version "0.78.1"
+  version "0.79.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-git-remote-aarch64-apple-darwin.tar.xz"
-      sha256 "d4a28ae46cf940a2a587d40d881c645489a86e07747d589eb69b4e37d9ce5480"
+      url "https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-git-remote-aarch64-apple-darwin.tar.xz"
+      sha256 "372cc245686ddaced9358eb645b981362e2aa4d56e7c9831a6d2ea1417b80e30"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-git-remote-x86_64-apple-darwin.tar.xz"
-      sha256 "e175ce9b2a416883640c50209a2c68b8f92bb073e560941bccdc23ca9cf944ba"
+      url "https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-git-remote-x86_64-apple-darwin.tar.xz"
+      sha256 "6f0d08f023a38995ee373b97a5e0bc4ee39edb22aaf4e9756596ce67f4fdcfc6"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-git-remote-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "31581d3ea777098b23bcca5751863337c59e26bc538dbfb10efb3f37fac37d2f"
+      url "https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-git-remote-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "d9699d7bcd5c9d4fbf665f2b168e44a0b544b4057f42c7c13deca8eab5ac799f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/panproto/panproto/releases/download/v0.78.1/panproto-git-remote-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "017b611dc7eb964a78ca0ce19f87932b7a6ef23dd01b69e55985215b38402a81"
+      url "https://github.com/panproto/panproto/releases/download/v0.79.0/panproto-git-remote-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "765cb683f06526db1b3f84d6523785efa44a044b5f455f4535fbc9d6077d3b71"
     end
   end
   license "MIT"
